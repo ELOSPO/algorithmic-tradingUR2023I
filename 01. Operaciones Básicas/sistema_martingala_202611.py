@@ -152,6 +152,8 @@ while True:
     print('Espero un minuto para volver a ejecutar el bot')
     time.sleep(60)
     
+
+    
 while True:
     for activo in lista_activos:
         bot_martingala(activo,mt5.TIMEFRAME_H1,-20,3,0.01,5,'MGSOV',2,1)
